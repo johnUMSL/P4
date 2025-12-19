@@ -1,0 +1,7 @@
+go
+int x = 1 :
+{ scan x :
+  cond [ x ?ge - 3 + 5 - 2 ]
+    output x :
+}
+exit

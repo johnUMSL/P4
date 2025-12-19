@@ -1,0 +1,10 @@
+go
+int x = 1
+  x1 = 2 :
+{ scan x :
+  loop [ x ?ge 1 ]
+  { output x :
+    set x = x - 2 :
+  }
+}
+exit

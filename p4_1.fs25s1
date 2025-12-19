@@ -1,0 +1,4 @@
+go
+{ output 10 :
+}
+exit

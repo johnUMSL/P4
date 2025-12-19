@@ -1,0 +1,8 @@
+go
+int x = 0
+    x1 = 0 :
+{ scan x :
+  set x1 = x :
+  output x1 :
+}
+exit
